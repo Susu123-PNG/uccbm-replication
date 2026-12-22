@@ -1,0 +1,6 @@
+﻿harmonized_variable,cgss2017_item,wvs7_item,harmonization_rule
+gender,Sex of respondent,Sex of respondent,"Male coded 1, female coded 0"
+age,Year of birth,Age at interview,Computed in years at the survey year
+education,Highest educational level attained,Highest educational level attained,Mapped to six ISCED categories
+household_income,Total annual household income,Scale of household income,Converted to within-survey deciles; logged values used in estimation
+region,Province of residence,Region of residence,Province codes aligned to the 28-province scheme
