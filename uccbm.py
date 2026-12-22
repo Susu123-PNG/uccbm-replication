@@ -9,8 +9,8 @@ Organizational-Behavior Factors》
   CGSS 2017 raw -> 01 清洗筛选(城市/缺失) -> 6,914
   WVS Wave7 China raw -> 02 清洗筛选 -> 1,857
   -> 03 合并 + 多重插补(m=20) + 抽样权重 -> 8,771 (71 cities)
-  -> 04 构念合成(表6题组) -> 05 意向模型(式6,11) + 行为模型(式12)
-     ML估计 vs PSO估计(式15,16) -> 06 基线对比(表5) -> 07 模拟恢复实验
+  -> 04 构念合成(表1题组) -> 05 意向模型(式6,11) + 行为模型(式12)
+     ML估计 vs PSO估计(式15,16) -> 06 基线对比(表6) -> 07 模拟恢复实验
      -> 08 图3-7
 
 原始数据说明：CGSS 2017 与 WVS Wave 7 微观数据受使用协议限制不可公开，
@@ -26,7 +26,7 @@ RNG = np.random.default_rng(2024)
 OUT = 'results'
 os.makedirs(OUT, exist_ok=True)
 
-# ---------------- 表6 构念-题组映射（按代码簿核填后启用） ----------------
+# ---------------- 表1 构念-题组映射（按代码簿核填后启用） ----------------
 # 代理题组：各构念取其对应题项的均值后做调查内标准化
 CONSTRUCT_ITEMS = {
     'attitude':   ['a30_cinema', 'a30_read', 'a30_culture'],   # CGSS A30-2/4/5
@@ -220,7 +220,7 @@ def make_figures(res, outdir=OUT):
            color=['#4878cf'] * 4 + ['#d65f5f'] * 4)
     ax.axhline(0, color='k', lw=0.8); ax.set_ylabel('Standardized coefficient')
     fig.tight_layout(); fig.savefig(f'{outdir}/fig4_paths.png', dpi=200); plt.close(fig)
-    # 图5：预测性能
+    # 图5：预测性能（两子图）
     fig, axes = plt.subplots(1, 2, figsize=(10, 3.6))
     names = ['MLR', 'TPB-SEM', 'XGBoost', 'UCCBM-ML', 'UCCBM+PSO']
     r2v = [res['MLR']['R2'], res['TPB-SEM']['R2'], res['XGBoost']['R2'],
