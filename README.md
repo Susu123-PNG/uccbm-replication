@@ -17,9 +17,9 @@ Both files must contain the following columns (column names can be modified in C
 Column	Meaning
 urban	Urban/rural indicator (1 = urban)
 city_code	Prefecture-level city administrative division code
-gender, age, educ, ln_income, region	Harmonized common variables (Table 1)
-a30_cinema, a30_read, a30_culture	CGSS A30 items 2, 4, 5 (Table 6 attitude item block)
-wvs_q3_leisure, wvs_q5_autonomy	WVS Q3, Q5 (Table 6 intrinsic motivation item block)
+gender, age, educ, ln_income, region	Harmonized common variables (Table 2)
+a30_cinema, a30_read, a30_culture	CGSS A30 items 2, 4, 5 (Table 1 attitude item block)
+wvs_q3_leisure, wvs_q5_autonomy	WVS Q3, Q5 (Table 1 intrinsic motivation item block)
 proxy_*	Table 6 proxy item blocks (rename columns according to actual items in the codebook and update CONSTRUCT_ITEMS)
 intention	Cultural consumption intention score (must be provided for real data)
 behavior	Cultural consumption behavior score / annual participation frequency (must be provided for real data)
